@@ -1,2 +1,14 @@
 # cache and other artifacts produced by Lean's Lake build tool
 .lake/
+
+# Codex
+.serena
+
+# 참고자료
+/references
+
+# 임시 파일
+/tmp
+
+# pdf render
+templates/
