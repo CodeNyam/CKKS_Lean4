@@ -14,7 +14,7 @@
 해당 작업을 시작하기 전에 관련 문서를 읽고 따른다. 작업이 여러 영역에 걸치면 해당 문서를 모두 읽는다.
 
 - 학습 순서, 수학 교재, CKKS·Attention 커리큘럼과 체크리스트: [ai/learning-curriculum.md](ai/learning-curriculum.md)
-- Lean 환경, 증명 원칙과 검증: [ai/lean-proof.md](ai/lean-proof.md)
+- Lean 환경, 교재의 정의·정리 정리 방식, 증명 원칙과 검증: [ai/lean-proof.md](ai/lean-proof.md)
 - 문서 작성과 수정, 문장 형식과 어투: [ai/document-writing.md](ai/document-writing.md)
 - PDF 발췌, Markdown·수식·그림 추출과 검증: [ai/pdf-extraction.md](ai/pdf-extraction.md)
 - 추출한 수학 교재 Markdown의 PDF 조판과 검증: [ai/pdf-typesetting.md](ai/pdf-typesetting.md)
