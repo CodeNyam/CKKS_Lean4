@@ -1,2 +1,3 @@
 import CKKSLean4.PractiveLean4
 import CKKSLean4.Hungerford.chap3_Ring
+import CKKSLean4.Hungerford.chap4_PolynomialArithmetic
